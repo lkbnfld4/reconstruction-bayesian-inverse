@@ -1,0 +1,14 @@
+ddfem==1.1.0
+dune_alugrid==2.12.0.4
+dune_common==2.12.0.4
+dune_fem==2.12.0.4
+dune_geometry==2.12.0.4
+dune_grid==2.12.0.4
+dune_istl==2.12.0.4
+dune_localfunctions==2.12.0.4
+fenics-ufl==2024.2.0
+matplotlib==3.11.2
+mpi4py==4.1.2
+numpy==2.5.5
+pygmsh==7.1.17
+scipy==1.18.1
